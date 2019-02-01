@@ -1,1 +1,0 @@
-**Looking for documentation?  Please visit https://ucf.github.io/Athena-Framework/**
